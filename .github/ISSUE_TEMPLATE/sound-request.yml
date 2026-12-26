@@ -1,0 +1,23 @@
+name: Sound request
+description: A sound is missing from the pack
+title: "Sound: "
+labels: [sound request]
+body:
+  - type: textarea
+    id: moment
+    attributes:
+      label: What happens on screen?
+      description: Describe the moment. It helps more than the name of the sound.
+      placeholder: A phone falls on a tiled floor and the screen cracks.
+    validations:
+      required: true
+  - type: input
+    id: length
+    attributes:
+      label: How long should it be?
+      placeholder: Under 1 second
+  - type: input
+    id: link
+    attributes:
+      label: Do you know a CC0 version somewhere?
+      placeholder: Link to the page that shows the licence
