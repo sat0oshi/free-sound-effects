@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://sat0oshi.github.io/free-sound-effects/"><img src="https://img.shields.io/badge/Listen_to_the_500_sounds-ffd21f?style=for-the-badge&labelColor=0b0a07" alt="Listen"></a>
-  <a href="https://github.com/sat0oshi/free-sound-effects/releases/latest/download/free-sound-effects-mp3.zip"><img src="https://img.shields.io/badge/Download_MP3-0b0a07?style=for-the-badge" alt="MP3"></a>
-  <a href="https://github.com/sat0oshi/free-sound-effects/releases/latest/download/free-sound-effects-wav.zip"><img src="https://img.shields.io/badge/Download_WAV-0b0a07?style=for-the-badge" alt="WAV"></a>
+  <a href="https://github.com/sat0oshi/free-sound-effects/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_MP3-0b0a07?style=for-the-badge" alt="MP3"></a>
+  <a href="https://github.com/sat0oshi/free-sound-effects/archive/refs/heads/wav.zip"><img src="https://img.shields.io/badge/Download_WAV-0b0a07?style=for-the-badge" alt="WAV"></a>
 </p>
 
 # Free Sound Effects
@@ -24,7 +24,7 @@
 - **500 sounds in 20 folders**, about 12 minutes in total. No sign-up, no watermark, no daily limit.
 - **Names that say what you hear**: `door-slam-1`, `sad-trombone`, `keyboard-typing-quick-long`.
 - **Ready to drop**: silence trimmed at the start, peaks at -3 dBFS, and -9 dBFS for the soft versions.
-- **MP3 in the repo, 24-bit WAV in the [release](https://github.com/sat0oshi/free-sound-effects/releases/latest).**
+- **MP3 on the main branch, 24-bit WAV on the [`wav` branch](https://github.com/sat0oshi/free-sound-effects/tree/wav).** Same names, same folders.
 - **A JSON catalogue** with tags, length and the exact time of the hit, for your scripts and your AI.
 
 ## Browse
@@ -54,7 +54,7 @@
 
 ## Use them
 
-**CapCut, Premiere Pro, DaVinci Resolve, Final Cut.** [Download the ZIP](https://github.com/sat0oshi/free-sound-effects/releases/latest/download/free-sound-effects-mp3.zip), unzip it, drag the folder into your media bin. It is sorted already.
+**CapCut, Premiere Pro, DaVinci Resolve, Final Cut.** [Download the ZIP](https://github.com/sat0oshi/free-sound-effects/archive/refs/heads/main.zip), unzip it, drag the `sfx` folder into your media bin. It is sorted already.
 
 **In code.** Link a file straight from the listening page:
 

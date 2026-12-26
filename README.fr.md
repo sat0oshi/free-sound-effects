@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://sat0oshi.github.io/free-sound-effects/"><img src="https://img.shields.io/badge/%C3%89couter_les_500_sons-ffd21f?style=for-the-badge&labelColor=0b0a07" alt="Listen"></a>
-  <a href="https://github.com/sat0oshi/free-sound-effects/releases/latest/download/free-sound-effects-mp3.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger_en_MP3-0b0a07?style=for-the-badge" alt="MP3"></a>
-  <a href="https://github.com/sat0oshi/free-sound-effects/releases/latest/download/free-sound-effects-wav.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger_en_WAV-0b0a07?style=for-the-badge" alt="WAV"></a>
+  <a href="https://github.com/sat0oshi/free-sound-effects/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger_en_MP3-0b0a07?style=for-the-badge" alt="MP3"></a>
+  <a href="https://github.com/sat0oshi/free-sound-effects/archive/refs/heads/wav.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger_en_WAV-0b0a07?style=for-the-badge" alt="WAV"></a>
 </p>
 
 # Effets sonores gratuits
@@ -24,7 +24,7 @@
 - **500 sons dans 20 dossiers**, environ 12 minutes au total. Pas d'inscription, pas de filigrane, pas de limite par jour.
 - **Des noms qui disent ce qu'on entend** (en anglais) : `door-slam-1`, `sad-trombone`, `keyboard-typing-quick-long`.
 - **Prêts à poser** : le blanc du début est coupé, les pics sont à -3 dBFS, et à -9 dBFS pour les versions douces.
-- **MP3 dans le repo, WAV 24 bits dans la [release](https://github.com/sat0oshi/free-sound-effects/releases/latest).**
+- **MP3 sur la branche principale, WAV 24 bits sur la [branche `wav`](https://github.com/sat0oshi/free-sound-effects/tree/wav).** Mêmes noms, mêmes dossiers.
 - **Un catalogue JSON** avec mots-clés, durée et moment exact du coup, pour tes scripts et ton IA.
 
 ## Parcourir
@@ -54,7 +54,7 @@
 
 ## Les utiliser
 
-**CapCut, Premiere Pro, DaVinci Resolve, Final Cut.** [Télécharge le ZIP](https://github.com/sat0oshi/free-sound-effects/releases/latest/download/free-sound-effects-mp3.zip), dézippe-le, glisse le dossier dans tes médias. Il est déjà rangé.
+**CapCut, Premiere Pro, DaVinci Resolve, Final Cut.** [Télécharge le ZIP](https://github.com/sat0oshi/free-sound-effects/archive/refs/heads/main.zip), dézippe-le, glisse le dossier `sfx` dans tes médias. Il est déjà rangé.
 
 **Avec Claude Code, Codex, Cursor ou un autre agent.** Installe le skill, puis demande ton sound design normalement :
 
