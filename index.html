@@ -25,7 +25,7 @@ button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--r);outline-offset:2px}
 .wrap{max-width:1480px;margin:0 auto;padding:0 clamp(16px,3vw,44px)}
 .top{padding-block:clamp(28px,5vw,64px) 26px}
-h1{font-size:clamp(46px,10.4vw,172px);line-height:.84;font-weight:900;font-stretch:125%;letter-spacing:-.045em}
+h1{font-size:clamp(46px,10.4vw,154px);line-height:.84;font-weight:900;font-stretch:125%;letter-spacing:-.045em}
 .lead{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;margin-top:clamp(20px,2.6vw,36px)}
 .lead p{max-width:56ch;font-size:clamp(17px,1.35vw,20px)}
 .get{display:flex;flex-wrap:wrap;gap:10px}
@@ -47,16 +47,16 @@ h1{font-size:clamp(46px,10.4vw,172px);line-height:.84;font-weight:900;font-stret
 section{padding-top:34px}
 h2{font-size:clamp(24px,2.4vw,36px);line-height:1;font-weight:850;font-stretch:118%;letter-spacing:-.02em;text-transform:capitalize;margin-bottom:14px}
 ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,218px),1fr));gap:2px}
-li{position:relative;min-width:0;content-visibility:auto;contain-intrinsic-height:104px}
-.play{display:block;width:100%;height:104px;padding:12px 12px 10px;background:var(--w);border:0;text-align:left;cursor:pointer}
+li{position:relative;min-width:0;content-visibility:auto;contain-intrinsic-height:118px}
+.play{display:block;width:100%;height:118px;padding:12px 12px 10px;background:var(--w);border:0;text-align:left;cursor:pointer}
 .play:hover{background:#fff}
 .play svg{display:block;width:100%;height:44px;overflow:visible}
 .play path{stroke:var(--k);stroke-width:2.2;vector-effect:non-scaling-stroke;fill:none}
 .play .done{stroke:var(--r);clip-path:inset(-4px calc(100% - var(--p,0%)) -4px 0)}
-.play b{display:block;margin-top:9px;padding-right:62px;font-size:15px;font-weight:650;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.play b{margin-top:9px;padding-right:62px;font-size:15px;font-weight:650;line-height:1.2;height:2.4em;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .on .play{background:var(--k);color:var(--w)}
 .on .play path{stroke:#6f6a58}.on .play .done{stroke:var(--y)}
-li small{position:absolute;right:46px;bottom:14px;font-size:13px;font-variant-numeric:tabular-nums;opacity:.65;pointer-events:none}
+li small{position:absolute;right:46px;bottom:12px;font-size:13px;font-variant-numeric:tabular-nums;opacity:.65;pointer-events:none}
 li a{position:absolute;right:0;bottom:0;width:44px;height:44px;display:grid;place-items:center}
 li a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2}
 li a:hover{color:var(--r)}
@@ -70,7 +70,7 @@ li a:hover{color:var(--r)}
 .more h3{font-size:17px;font-weight:800;margin-bottom:8px}
 .more nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:26px}
 .more nav a{min-height:32px;display:inline-flex;align-items:center}
-@media(max-width:760px){.more .wrap{grid-template-columns:1fr}.bar input{height:54px}ul{grid-template-columns:repeat(2,minmax(0,1fr))}.play b{padding-right:36px;font-size:14px}li small{display:none}.play{padding-inline:10px}}
+@media(max-width:760px){.more .wrap{grid-template-columns:1fr}.bar input{height:54px}ul{grid-template-columns:repeat(2,minmax(0,1fr))}.play b{padding-right:30px;font-size:14px}li small{display:none}.play{padding-inline:10px}}
 </style>
 </head>
 <body>
